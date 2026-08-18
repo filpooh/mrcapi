@@ -21,7 +21,7 @@ class DataRequest(BaseModel):
 #0 regression
 #1 status
 app = FastAPI()
-
+#python -m uvicorn Endpoint:app --reload --host 127.0.0.1 --port 8000
 '''python -m uvicorn Endpoint:app --reload --host 127.0.0.1 --port 8000
 '''
 @app.post("/Data")
